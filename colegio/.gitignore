@@ -1,0 +1,20 @@
+# Archivos de Django y Python
+__pycache__/
+*.pyc
+*.log
+*.pot
+*.mo
+*.orig
+.DS_Store
+
+# Base de datos local (NO debe subirse)
+db.sqlite3
+
+# Entornos virtuales
+/venv/
+/env/
+
+# Archivos sensibles y estáticos generados
+.env
+/static_root/
+/media/
